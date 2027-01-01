@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1584" height="396" viewBox="0 0 1584 396">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="1" stop-color="#102a43"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#25d6e8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1584" height="396" fill="url(#bg)"/>
+  <g opacity=".15" stroke="#25d6e8">
+    <path d="M0 50H1584M0 100H1584M0 150H1584M0 200H1584M0 250H1584M0 300H1584M0 350H1584"/>
+    <path d="M50 0V396M100 0V396M150 0V396M200 0V396M250 0V396M300 0V396M350 0V396M400 0V396M450 0V396M500 0V396M550 0V396M600 0V396M650 0V396M700 0V396M750 0V396M800 0V396M850 0V396M900 0V396M950 0V396M1000 0V396M1050 0V396M1100 0V396M1150 0V396M1200 0V396M1250 0V396M1300 0V396M1350 0V396M1400 0V396M1450 0V396M1500 0V396M1550 0V396"/>
+  </g>
+  <g transform="translate(1120 90)">
+    <rect x="0" y="0" width="250" height="250" rx="12" fill="#0b1929" stroke="#25d6e8" stroke-width="3"/>
+    <path d="M125 25V225M25 125H225" stroke="#25d6e8" opacity=".45"/>
+    <circle cx="125" cy="125" r="72" fill="none" stroke="#25d6e8" stroke-width="3"/>
+    <circle cx="125" cy="125" r="18" fill="#25d6e8"/>
+  </g>
+  <text x="105" y="145" fill="#eaf3fb" font-family="Arial, sans-serif" font-size="72" font-weight="700">YASH VICHAVE</text>
+  <rect x="105" y="174" width="690" height="5" fill="url(#accent)"/>
+  <text x="105" y="230" fill="#25d6e8" font-family="monospace" font-size="28" letter-spacing="4">EMBEDDED SYSTEMS • IOT • AUTOMATION</text>
+  <text x="105" y="278" fill="#9bb0c5" font-family="Arial, sans-serif" font-size="20">Electronics &amp; Communication Engineering</text>
+</svg>

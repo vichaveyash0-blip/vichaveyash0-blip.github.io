@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Yash Vichave - Electronics & Communication Engineering student portfolio focused on Embedded Systems, IoT and Industrial Automation.">
+  <title>Yash Vichave | ECE Engineering Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2307111f'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='monospace' font-size='28' fill='%2325d6e8'%3EYV%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <header class="nav-wrap">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Yash Vichave home"><span>&lt;</span>YV<span>/&gt;</span></a>
+      <button class="menu-btn" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <div class="nav-links">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <select id="language" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="hi">हि</option>
+          <option value="mr">मरा</option>
+        </select>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="hero.eyebrow">ECE • EMBEDDED • IOT • AUTOMATION</p>
+        <h1><span data-i18n="hero.title">Engineering practical</span><br><em data-i18n="hero.titleAccent">electronics &amp; systems.</em></h1>
+        <p class="hero-text" data-i18n="hero.text">B.Tech Electronics & Communication Engineering student building focused experience in embedded systems, IoT monitoring, and industrial automation.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects" data-i18n="hero.projects">View Projects</a>
+          <a class="button ghost" href="resume.pdf" download data-i18n="hero.resume">Download Resume</a>
+        </div>
+      </div>
+      <div class="engine-card reveal" aria-label="Engineering focus panel">
+        <div class="engine-head"><span>SYSTEM_FOCUS</span><span class="status-dot">ONLINE</span></div>
+        <div class="circuit-board">
+          <div class="trace trace-a"></div><div class="trace trace-b"></div><div class="trace trace-c"></div>
+          <div class="node node-a"></div><div class="node node-b"></div><div class="node node-c"></div>
+          <div class="chip"><strong>ECE</strong><small>2028</small></div>
+        </div>
+        <div class="engine-metrics">
+          <div><span>FOCUS</span><strong>EMBEDDED</strong></div>
+          <div><span>STACK</span><strong>C / PYTHON</strong></div>
+          <div><span>LOCATION</span><strong>NASHIK, IN</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section container">
+      <div class="section-heading reveal"><span>01</span><h2 data-i18n="about.title">About Me</h2></div>
+      <div class="about-grid">
+        <div class="copy-card reveal">
+          <p data-i18n="about.p1">I am Yash Vichave, an Electronics & Communication Engineering student from Nashik, Maharashtra. My interests are in embedded development, sensors, IoT monitoring, PLCs, and automation workflows.</p>
+          <p data-i18n="about.p2">I am continuing to build a technically credible portfolio through documented experiments, verifiable source code, and clear separation between academic work and completed implementations.</p>
+        </div>
+        <div class="fact-grid reveal">
+          <article><span>Diploma</span><strong>ECE / 80.10%</strong></article>
+          <article><span>B.Tech</span><strong>ECE / 2028</strong></article>
+          <article><span>Primary Focus</span><strong>Embedded + IoT</strong></article>
+          <article><span>Secondary Focus</span><strong>Automation</strong></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section container">
+      <div class="section-heading reveal"><span>02</span><h2 data-i18n="skills.title">Technical Skills</h2></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="card-icon">C</div><h3>Programming</h3><p>C · Embedded C · Python · Arduino C++</p><div class="meter"><i style="--value:72%"></i></div></article>
+        <article class="skill-card reveal"><div class="card-icon">MC</div><h3>Embedded Systems</h3><p>Arduino · ESP32 · ESP-IDF · 8051</p><div class="meter"><i style="--value:68%"></i></div></article>
+        <article class="skill-card reveal"><div class="card-icon">IOT</div><h3>IoT</h3><p>MQTT · Node-RED · Sensors · Monitoring</p><div class="meter"><i style="--value:60%"></i></div></article>
+        <article class="skill-card reveal"><div class="card-icon">PLC</div><h3>Industrial Automation</h3><p>PLC · Ladder · SCADA · HMI · Modbus · RS485</p><div class="meter"><i style="--value:58%"></i></div></article>
+        <article class="skill-card reveal"><div class="card-icon">PCB</div><h3>Electronics Tools</h3><p>MATLAB · EasyEDA · KiCad · PCB · Debugging</p><div class="meter"><i style="--value:65%"></i></div></article>
+        <article class="skill-card reveal"><div class="card-icon">GIT</div><h3>Engineering Workflow</h3><p>Git · GitHub · Documentation · Testing</p><div class="meter"><i style="--value:70%"></i></div></article>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-heading reveal"><span>03</span><h2 data-i18n="projects.title">Projects Showcase</h2></div>
+      <div class="project-grid">
+        <article class="project-card reveal"><div class="project-visual motion"><span>LIGHT / MOTION</span></div><div class="project-body"><div class="project-meta"><span>Academic</span><span>Documentation</span></div><h3>Motion Activated Multiple Light System</h3><p>Motion sensing, control-flow documentation, and safe load-control structure.</p><a href="https://github.com/vichaveyash0-blip/motion-activated-multiple-light-system">View repository ↗</a></div></article>
+        <article class="project-card reveal"><div class="project-visual touch"><span>TOUCH / INPUT</span></div><div class="project-body"><div class="project-meta"><span>Academic</span><span>Documentation</span></div><h3>Touch Sensor Circuit</h3><p>Evidence-safe documentation for a touch-sensing circuit implementation.</p><a href="https://github.com/vichaveyash0-blip/touch-sensor-circuit">View repository ↗</a></div></article>
+        <article class="project-card reveal"><div class="project-visual supply"><span>15V / LM7815</span></div><div class="project-body"><div class="project-meta"><span>Academic</span><span>Documentation</span></div><h3>15V DC Power Supply</h3><p>Regulated DC supply documentation with no inferred measurements or components.</p><a href="https://github.com/vichaveyash0-blip/regulated-dc-power-supply">View repository ↗</a></div></article>
+        <article class="project-card reveal"><div class="project-visual logic"><span>BC547 / LOGIC</span></div><div class="project-body"><div class="project-meta"><span>Academic</span><span>Documentation</span></div><h3>Basic Logic Gates using BC547</h3><p>Transistor-level logic study organized around verified schematics and truth tables.</p><a href="https://github.com/vichaveyash0-blip/bc547-basic-logic-gates">View repository ↗</a></div></article>
+      </div>
+      <div class="study-list reveal">
+        <h3>Planned / academic study topics</h3>
+        <p>Li-Fi Project · ABCD Parameters of Two-Port Network · Mesh Analysis · Touchscreen Technology Study · ESP32 IoT Monitoring · PLC Automation</p>
+      </div>
+    </section>
+
+    <section id="architecture" class="section container">
+      <div class="section-heading reveal"><span>04</span><h2>Engineering Architecture</h2></div>
+      <div class="architecture-grid">
+        <article class="diagram-card reveal"><h3>Embedded monitoring concept</h3><pre class="diagram">[ Sensors ] --> [ ESP32 ] --> [ MQTT ]
+     |             |             |
+[ Analog/Digital ] [ GPIO ]  [ Broker ]
+                                  |
+                          [ Node-RED/UI ]
+<span>Example architecture — implementation evidence pending</span></pre></article>
+        <article class="diagram-card reveal"><h3>Automation concept</h3><pre class="diagram">[ Sensors ] --> [ PLC ] --> [ Actuator ]
+     |             |             |
+ [ HMI ]      [ Ladder ]     [ SCADA ]
+<span>Example architecture — implementation evidence pending</span></pre></article>
+      </div>
+    </section>
+
+    <section id="education" class="section container">
+      <div class="section-heading reveal"><span>05</span><h2 data-i18n="education.title">Education &amp; Roadmap</h2></div>
+      <div class="timeline">
+        <article class="reveal"><span>2024 — 2028</span><h3>B.Tech, Electronics &amp; Communication Engineering</h3><p>Currently pursuing. Expected completion: 2028.</p></article>
+        <article class="reveal"><span>Completed</span><h3>Diploma, Electronics &amp; Communication Engineering</h3><p>Completed with 80.10%.</p></article>
+      </div>
+    </section>
+
+    <section id="resume" class="section container">
+      <div class="section-heading reveal"><span>06</span><h2>Resume</h2></div>
+      <div class="resume-panel reveal">
+        <div><p>Concise technical resume for engineering internship and placement applications.</p><div class="hero-actions"><a class="button primary" href="resume.pdf" download>Download PDF</a><a class="button ghost" href="resume.html">Open Interactive Resume</a></div></div>
+        <div class="resume-status"><span>DOCUMENT STATUS</span><strong>Verified profile facts</strong></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container">
+      <div class="section-heading reveal"><span>07</span><h2 data-i18n="contact.title">Contact</h2></div>
+      <div class="contact-grid">
+        <div class="contact-copy reveal"><h3>Let’s discuss engineering opportunities.</h3><p>For internships, technical projects, or professional collaboration.</p><a href="mailto:vichaveyash0@gmail.com">vichaveyash0@gmail.com</a></div>
+        <form id="contact-form" class="contact-form reveal">
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="button primary" type="submit">Open Email Draft</button>
+          <p class="form-note">This form opens a draft in your email application; it does not collect or store personal data.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container"><p>© <span id="year"></span> Yash Vichave</p><div><a href="https://github.com/vichaveyash0-blip">GitHub</a><a href="https://www.linkedin.com/in/yash-vichave-a3a9a6333">LinkedIn</a></div></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
